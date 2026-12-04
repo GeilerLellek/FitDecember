@@ -1,0 +1,2 @@
+FitDecember 2.0
+ZIP entpacken und alle Dateien auf einem statischen HTTPS-Webhost bereitstellen. In Android Chrome öffnen und zum Startbildschirm hinzufügen. Keine Cloud-Datenbank. Backup vor einem Wechsel der Adresse exportieren und importieren. Die HTML-Einzeldatei funktioniert ohne Hosting, sofern der Browser lokalen Speicher zulässt. Keine automatische Foto-KI; Portionsschätzung manuell. Timer-Signale im Hintergrund nicht garantiert.
